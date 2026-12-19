@@ -1,0 +1,21 @@
+@"
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Secrets and local variables
+*.tfvars
+*.auto.tfvars
+.env
+
+# OS and editor
+.DS_Store
+.vscode/
+"@ | Set-Content .gitignore
